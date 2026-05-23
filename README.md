@@ -268,9 +268,9 @@ This project is developed strictly for educational and authorized testing purpos
 ## Deployment Issue
 Cybersecurity tools are often:
 
-desktop apps
-internal tools
-CLI utilities
-local dashboards
+- desktop apps
+- internal tools
+- CLI utilities
+- local dashboards
 
 NOT public cloud apps.
