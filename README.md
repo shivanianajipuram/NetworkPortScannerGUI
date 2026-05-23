@@ -264,20 +264,13 @@ Therefore, all computers may not generate the exact same scan results.
 This project is developed strictly for educational and authorized testing purposes only. Unauthorized scanning of public systems or networks is prohibited.
 
 ---
+## IMPORTANT NOTE
+## Deployment Issue
+Cybersecurity tools are often:
 
-## Resume Description
+desktop apps
+internal tools
+CLI utilities
+local dashboards
 
-Developed a GUI-based advanced network port scanner using Python, Socket Programming, and Nmap integration to detect open ports, running services, and perform banner grabbing. Implemented multithreading, service enumeration, and real-time scan visualization in a cybersecurity-focused application.
-
----
-
-## Future Enhancements
-
-- Vulnerability Detection
-- CVE Lookup Integration
-- PDF Report Export
-- Device Discovery
-- OS Fingerprinting
-- Packet Sniffing using Scapy
-- Scan History Storage
-- Flask Web Dashboard
+NOT public cloud apps.
